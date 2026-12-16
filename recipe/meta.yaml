@@ -3,7 +3,7 @@
 
 package:
   name: r-msos
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6ba65c57cc3ad61935beb63cd925ecf4fd2ac41462eb681eb193b16484c1e9b9
 
 build:
-  number: 4
+  number: 5
   noarch: generic
 
   rpaths:
